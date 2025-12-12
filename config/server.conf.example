@@ -1,0 +1,8 @@
+
+[Interface]
+Address = 10.8.0.1/24
+ListenPort = 51820
+PrivateKey = <SERVER_PRIVATE_KEY>
+
+# Replace the placeholder with the actual server private key.
+# Client peer configurations will be added below.
