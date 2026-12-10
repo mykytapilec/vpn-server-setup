@@ -1,0 +1,31 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# WireGuard private keys and configurations
+*.key
+*.pem
+*.p12
+*.pfx
+*.conf
+!config/server.conf.example
+
+# Generated client configurations
+clients/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.swp
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Operating system
+Thumbs.db
